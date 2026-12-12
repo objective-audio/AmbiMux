@@ -15,16 +15,27 @@
 
 ## Installation
 
-### Build Instructions
+### Install the `ambimux` command
 
 ```bash
-# Clone the repository
 git clone https://github.com/objective-audio/AmbiMux.git
 cd AmbiMux
+./install.sh
+```
 
-# Build
+`install.sh` builds the release binary and copies it to `~/.local/bin/ambimux`. It also adds `$HOME/.local/bin` to `~/.zprofile` when that line is missing. Open a new terminal, then run:
+
+```bash
+ambimux --help
+```
+
+### Build only
+
+```bash
 swift build -c release
 ```
+
+The binary is at `.build/release/ambimux`.
 
 ## Requirements
 
